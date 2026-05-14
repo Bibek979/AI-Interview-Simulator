@@ -1,0 +1,107 @@
+.setup-card {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(17, 24, 39, 0.08);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+    display: grid;
+    gap: 1.5rem;
+}
+
+.setup-copy h2,
+.interview-card h2,
+.result-card h2 {
+    margin: 0.25rem 0 0.5rem;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.setup-copy p,
+.result-summary,
+.question-panel h3,
+.recording-meta,
+.result-details p {
+    margin: 0;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.section-label,
+.question-label,
+.result-details span,
+.custom-topic-field span {
+    margin: 0;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.setup-form {
+    display: grid;
+    gap: 1rem;
+}
+
+.topic-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.topic-chip,
+.topic-pill {
+    border: 1px solid rgba(17, 24, 39, 0.08);
+    border-radius: 999px;
+    padding: 0.65rem 1rem;
+    background: #fff;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.topic-chip {
+    cursor: pointer;
+}
+
+.topic-chip.active {
+    background: linear-gradient(135deg, #0f172a, #1f2937);
+    color: #fff;
+}
+
+.custom-topic-field {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.custom-topic-field textarea {
+    min-height: 110px;
+    border-radius: 18px;
+    border: 1px solid rgba(15, 23, 42, 0.12);
+    padding: 1rem 1.1rem;
+    resize: vertical;
+    font: inherit;
+    color: #0f172a;
+    background: #f8fafc;
+}
+
+.primary-action {
+    border: none;
+    border-radius: 999px;
+    padding: 0.9rem 1.4rem;
+    background: linear-gradient(135deg, #0f172a, #334155);
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 16px 28px rgba(15, 23, 42, 0.18);
+}
+
+.primary-action:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+@media (max-width: 768px) {
+    .setup-card {
+        padding: 1.25rem;
+    }
+}

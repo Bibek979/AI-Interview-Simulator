@@ -1,0 +1,118 @@
+.interview-card {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(17, 24, 39, 0.08);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+    display: grid;
+    gap: 1.25rem;
+}
+
+.interview-header,
+.result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.recording-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 999px;
+    padding: 0.55rem 0.9rem;
+    background: #e2e8f0;
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.recording-indicator.active {
+    background: rgba(220, 38, 38, 0.12);
+    color: #b91c1c;
+}
+
+.recording-dot {
+    width: 0.65rem;
+    height: 0.65rem;
+    border-radius: 999px;
+    background: currentColor;
+    box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.45);
+    animation: pulseDot 1.4s ease-in-out infinite;
+}
+
+.voice-animation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 100px;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.04), rgba(148, 163, 184, 0.15));
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.voice-animation span {
+    width: 0.55rem;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #0f172a, #64748b);
+    animation: voiceBars 1.1s ease-in-out infinite;
+}
+
+.voice-animation span:nth-child(1) { height: 26px; animation-delay: 0s; }
+.voice-animation span:nth-child(2) { height: 44px; animation-delay: 0.12s; }
+.voice-animation span:nth-child(3) { height: 64px; animation-delay: 0.24s; }
+.voice-animation span:nth-child(4) { height: 34px; animation-delay: 0.36s; }
+.voice-animation span:nth-child(5) { height: 54px; animation-delay: 0.48s; }
+
+.question-panel {
+    display: grid;
+    gap: 0.35rem;
+    padding: 1.25rem;
+    border-radius: 20px;
+    background: #f8fafc;
+}
+
+.topics-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.recording-meta,
+.result-details {
+    display: grid;
+    gap: 0.4rem;
+}
+
+.recording-warning,
+.error-banner {
+    border-radius: 16px;
+    padding: 0.9rem 1rem;
+    background: rgba(234, 88, 12, 0.12);
+    color: #9a3412;
+    font-weight: 600;
+}
+
+@keyframes voiceBars {
+    0%, 100% { transform: scaleY(0.65); opacity: 0.7; }
+    50% { transform: scaleY(1.4); opacity: 1; }
+}
+
+@keyframes pulseDot {
+    0% { box-shadow: 0 0 0 0 rgba(185, 28, 28, 0.42); }
+    70% { box-shadow: 0 0 0 12px rgba(185, 28, 28, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(185, 28, 28, 0); }
+}
+
+@media (max-width: 768px) {
+    .interview-card {
+        padding: 1.25rem;
+    }
+
+    .interview-header,
+    .result-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

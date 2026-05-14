@@ -1,0 +1,11 @@
+.venv
+/ai_interview_simulator_frontend/dist
+/ai_interview_simulator_frontend/node_modules
+/ai_interview_simulator_frontend/.env
+/backend/alembic.ini
+/backend/venv
+/backend/.env
+/ai_interview_simulator_frontend/package-lock.json
+/ai_interview_simulator_frontend/package.json
+__pycache__/
+*.pyc
